@@ -1,0 +1,6 @@
+github.com/KarpelesLab/pktkit v0.1.2 h1:cx0D3rVMJPdMz6DH5VvGF32SOiqruJdS1o+HOirhzjA=
+github.com/KarpelesLab/pktkit v0.1.2/go.mod h1:O1UK0qxY2Qm5c8F4AcFJQUef7fohObkn+97h0f4AUsM=
+golang.org/x/crypto v0.49.0 h1:+Ng2ULVvLHnJ/ZFEq4KdcDd/cfjrrjjNSXNzxg0Y4U4=
+golang.org/x/crypto v0.49.0/go.mod h1:ErX4dUh2UM+CFYiXZRTcMpEcN8b/1gxEuv3nODoYtCA=
+golang.org/x/sys v0.42.0 h1:omrd2nAlyT5ESRdCLYdm3+fMfNFE/+Rf4bDIQImRJeo=
+golang.org/x/sys v0.42.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
